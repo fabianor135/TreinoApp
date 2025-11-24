@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.TreinoApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Tons mais suaves no modo escuro -->
+        <item name="colorPrimary">#FF8F00</item>
+        <item name="colorPrimaryContainer">#FFB300</item>
+
+        <item name="android:textColorPrimary">#FFFFFF</item>
+
+        <!-- Fundo dark real -->
+        <item name="android:colorBackground">#0D0D0D</item>
+
+        <item name="materialButtonStyle">@style/TreinoButtonStyle</item>
+    </style>
+
+    <style name="Theme.TreinoApp" parent="Base.Theme.TreinoApp" />
+
+    <style name="TreinoButtonStyle" parent="Widget.Material3.Button">
+        <item name="cornerRadius">22dp</item>
+        <item name="backgroundTint">#FF8F00</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+</resources>
